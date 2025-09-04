@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Greetings of Nations in Kazakhstan</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 160px;
+      height: 100px;
+      margin: 10px;
+      perspective: 1000px;
+      cursor: pointer;
+    }
+    .inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+    .card.flipped .inner {
+      transform: rotateY(180deg);
+    }
+    .front, .back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .front {
+      background: #4a90e2;
+      color: white;
+    }
+    .back {
+      background: #f8e71c;
+      color: #333;
+      transform: rotateY(180deg);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Крупные нации -->
+  <div class="card"><div class="inner"><div class="front">Kazakh</div><div class="back">Sälemetsiz be</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Russian</div><div class="back">Privet</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Ukrainian</div><div class="back">Pryvit</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Uzbek</div><div class="back">Salom</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Kyrgyz</div><div class="back">Salam</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Tatar</div><div class="back">Isänme</div></div></div>
+  <div class="card"><div class="inner"><div class="front">German</div><div class="back">Hallo</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Polish</div><div class="back">Cześć</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Korean</div><div class="back">Annyeonghaseyo</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Uighur</div><div class="back">Ässalamu eleykum</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Turkish</div><div class="back">Merhaba</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Jewish</div><div class="back">Shalom</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Armenian</div><div class="back">Barev</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Georgian</div><div class="back">Gamarjoba</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Azerbaijani</div><div class="back">Salam</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Belarusian</div><div class="back">Pryvitanne</div></div></div>
+
+  <!-- Малые народы -->
+  <div class="card"><div class="inner"><div class="front">Chuvash</div><div class="back">Săvarăm</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Moldovan</div><div class="back">Bună</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Lithuanian</div><div class="back">Labas</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Latvian</div><div class="back">Sveiki</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Estonian</div><div class="back">Tere</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Hungarian</div><div class="back">Szia</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Bulgarian</div><div class="back">Zdravey</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Serbian</div><div class="back">Zdravo</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Croatian</div><div class="back">Bok</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Romanian</div><div class="back">Salut</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Ossetian</div><div class="back">Æz fættæmæ</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Abkhaz</div><div class="back">Bzia sha</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Kalmyk</div><div class="back">Sain baina</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Buryat</div><div class="back">Sain baina</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Yakut</div><div class="back">Enkeni</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Mari</div><div class="back">Shum la</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Mordvin</div><div class="back">Shumbratchi</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Komi</div><div class="back">Vezho</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Chechen</div><div class="back">Salam</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Dagestani</div><div class="back">Salam</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Tajik</div><div class="back">Salom</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Greek</div><div class="back">Yia sou</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Chinese</div><div class="back">Nǐ hǎo</div></div></div>
+
+  <!-- Новые по твоему запросу -->
+  <div class="card"><div class="inner"><div class="front">Iranian (Persian)</div><div class="back">Salam</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Dungan</div><div class="back">Ni hao</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Turkmen</div><div class="back">Salam</div></div></div>
+  <div class="card"><div class="inner"><div class="front">Arab</div><div class="back">As-salamu alaykum</div></div></div>
+
+  <script>
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('click', () => {
+        card.classList.toggle('flipped');
+      });
+    });
+  </script>
+
+</body>
+</html>
